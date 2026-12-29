@@ -15,6 +15,10 @@ Development used the **`godot-mcp-plugin`** and **`aseprite-ai-artist`** MCP ser
 - Sounds are generated in GDScript; no external audio files are required.
 - Closing the window does not immediately exit the game. To quit, hold **Escape for 3 seconds** until the ring around the character fills.
 
+## Screenshots
+
+![Bebocho gameplay showing the character and colorful pixel-art shapes](screenshots/Screenshot_20261229_000648.png)
+
 ## Requirements
 
 - [Godot 4.8](https://godotengine.org/) or a compatible Godot 4.x release.

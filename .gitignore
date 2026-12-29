@@ -1,0 +1,41 @@
+# Godot 4+ generated files and caches
+.godot/
+.import/
+/android/
+*.translation
+
+# Exported games and other build output
+/build/
+/builds/
+/export/
+/exports/
+*.pck
+/godot-mcp-toolkit-*.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+logs/
+
+# Local environment and editor settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# AIDLC related files
+.aidlc/
+core/
+.claude/
+.opencode/
+addons/
+opencode*
+*mcp*
